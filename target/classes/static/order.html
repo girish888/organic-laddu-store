@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order TrueBites Laddus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="order-page">
+    <header class="site-header solid-header">
+        <a class="brand" href="/">
+            <img src="/assets/truebites-logo.png" alt="TrueBites logo">
+            <span>TrueBites</span>
+        </a>
+        <nav>
+            <a href="/">Home</a>
+            <a class="nav-button" href="/order.html">Order</a>
+        </nav>
+    </header>
+
+    <main class="order-layout">
+        <section class="order-summary">
+            <p class="eyebrow">Ordering page</p>
+            <h1>TrueBites organic dry fruit laddu box</h1>
+            <p>Each laddu is prepared with kaju, almond, dates, sunflower seeds, flax seeds, pumpkin seeds, and ghee.</p>
+            <div class="price-box">
+                <span>Starting from</span>
+                <strong>Rs. 350</strong>
+                <small>for a fresh 250g pack</small>
+            </div>
+            <ul class="details-list">
+                <li>No refined sugar</li>
+                <li>Freshly prepared after order</li>
+                <li>Good for gifting and daily snacks</li>
+            </ul>
+        </section>
+
+        <section class="form-panel">
+            <h2>Place your order</h2>
+            <form id="orderForm">
+                <label>
+                    Full name
+                    <input name="customerName" type="text" required placeholder="Your name">
+                </label>
+                <label>
+                    Email
+                    <input name="email" type="email" required placeholder="name@example.com">
+                </label>
+                <label>
+                    Phone
+                    <input name="phone" type="tel" required placeholder="Mobile number">
+                </label>
+                <label>
+                    Pack size
+                    <select name="packSize" required>
+                        <option value="250g pack">250g pack</option>
+                        <option value="500g pack">500g pack</option>
+                        <option value="1kg family pack">1kg family pack</option>
+                        <option value="Gift box">Gift box</option>
+                    </select>
+                </label>
+                <label>
+                    Quantity
+                    <input name="quantity" type="number" min="1" value="1" required>
+                </label>
+                <label class="full-field">
+                    Delivery address
+                    <textarea name="address" rows="4" required placeholder="House number, street, city, pincode"></textarea>
+                </label>
+                <label class="full-field">
+                    Notes
+                    <textarea name="notes" rows="3" placeholder="Any special request"></textarea>
+                </label>
+                <button class="primary-button form-button" type="submit">Submit Order</button>
+                <p id="orderMessage" class="form-message" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="/js/order.js"></script>
+</body>
+</html>
